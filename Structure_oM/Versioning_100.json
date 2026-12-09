@@ -1,10 +1,18 @@
 {
   "Type": {
     "ToNew": {
-      "BH.oM.Structure.Elements.EdgeCondition": "BH.oM.Structure.FloorSystem.EdgeCondition"
+      "BH.oM.Structure.Elements.EdgeCondition": "BH.oM.Structure.FloorSystem.EdgeCondition",
+      "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridConcreteOnTimber": "BH.oM.Structure.FloorSystem.HybridConcreteOnTimber",
+      "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcrete": "BH.oM.Structure.FloorSystem.HybridTimberOnConcrete",
+      "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcreteAndTimber": "BH.oM.Structure.FloorSystem.HybridTimberOnConcreteAndTimber",
+      "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnSteel": "BH.oM.Structure.FloorSystem.HybridTimberOnSteel"
     },
     "ToOld": {
-      "BH.oM.Structure.FloorSystem.EdgeCondition": "BH.oM.Structure.Elements.EdgeCondition"
+      "BH.oM.Structure.FloorSystem.EdgeCondition": "BH.oM.Structure.Elements.EdgeCondition",
+      "BH.oM.Structure.FloorSystem.HybridConcreteOnTimber": "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridConcreteOnTimber",
+      "BH.oM.Structure.FloorSystem.HybridTimberOnConcrete": "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcrete",
+      "BH.oM.Structure.FloorSystem.HybridTimberOnConcreteAndTimber": "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcreteAndTimber",
+      "BH.oM.Structure.FloorSystem.HybridTimberOnSteel": "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnSteel"
     }
   }
 }

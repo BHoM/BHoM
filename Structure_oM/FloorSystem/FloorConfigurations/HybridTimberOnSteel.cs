@@ -30,7 +30,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 
-namespace BH.oM.Structure.FloorSystem.FloorConfigurations
+namespace BH.oM.Structure.FloorSystem
 {
     [Description("Hybrid floor configuration of a timber slab on top of a steel frame of primary and secondary beams.")]
     public class HybridTimberOnSteel : BHoMObject, IFloorConfiguration, ISteelFrameConfiguration, ITimberSlabConfiguration<ISurfaceProperty>
