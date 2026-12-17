@@ -1,6 +1,6 @@
 /*
  * This file is part of the Buildings and Habitats object Model (BHoM)
- * Copyright (c) 2015 - 2026, the respective contributors. All rights reserved.
+ * Copyright (c) 2015 - 2027, the respective contributors. All rights reserved.
  *
  * Each contributor holds copyright over their respective contributions.
  * The project versioning (Git) records all such contribution source information.
@@ -38,10 +38,10 @@ namespace BH.oM.Diffing
         /**** Properties                                ****/
         /***************************************************/
 
-        public Guid StreamID { get; }
-        public string StreamName { get; }
-        public string Description { get; }
-        public long Timestamp { get; }
+        public virtual Guid StreamID { get; }
+        public virtual string StreamName { get; }
+        public virtual string Description { get; }
+        public virtual long Timestamp { get; }
 
         /***************************************************/
         /**** Constructor                               ****/
@@ -58,6 +58,7 @@ namespace BH.oM.Diffing
         /***************************************************/
     }
 }
+
 
 
 

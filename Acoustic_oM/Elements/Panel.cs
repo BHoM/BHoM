@@ -1,6 +1,6 @@
 /*
  * This file is part of the Buildings and Habitats object Model (BHoM)
- * Copyright (c) 2015 - 2026, the respective contributors. All rights reserved.
+ * Copyright (c) 2015 - 2027, the respective contributors. All rights reserved.
  *
  * Each contributor holds copyright over their respective contributions.
  * The project versioning (Git) records all such contribution source information.
@@ -36,7 +36,7 @@ namespace BH.oM.Acoustic
 
         public virtual int PanelID { get; set; } = 0;
 
-        public Dictionary<Frequency, double> R { get; set; } = new Dictionary<Frequency, double>
+        public virtual Dictionary<Frequency, double> R { get; set; } = new Dictionary<Frequency, double>
         {
             { Frequency.Hz63, 1 }, { Frequency.Hz125, 1 }, { Frequency.Hz250, 1 }, { Frequency.Hz500, 1 }, { Frequency.Hz1000, 1 },
             { Frequency.Hz2000, 1 }, { Frequency.Hz4000, 1 }, { Frequency.Hz8000, 1 }, { Frequency.Hz16000, 1 },
@@ -46,6 +46,7 @@ namespace BH.oM.Acoustic
         /***************************************************/
     }
 }
+
 
 
 

@@ -7,7 +7,7 @@
     <Description>https://github.com/BHoM/BHoM</Description>
     <Copyright>Copyright © https://github.com/BHoM</Copyright>
     <AssemblyVersion>10.0.0.0</AssemblyVersion>
-    <FileVersion>10.0.0.0</FileVersion>
+    <FileVersion>10.1.0.0</FileVersion>
     <Version>5.0.0</Version>
     <RootNamespace>BH.oM.Acoustic</RootNamespace>
   </PropertyGroup>
@@ -17,7 +17,7 @@
   </PropertyGroup>
 
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
-    <Exec Command="xcopy &quot;$(TargetDir)$(TargetFileName)&quot;  &quot;C:\ProgramData\BHoM\Assemblies&quot; /Y" />
+    <Exec Command="xcopy &quot;$(TargetDir)$(TargetFileName)&quot;  &quot;$(ProgramData)\BHoM\Assemblies&quot; /Y" />
   </Target>
 
   <ItemGroup>

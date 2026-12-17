@@ -1,5 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-
+<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<TargetFramework>netstandard2.0</TargetFramework>
 		<AssemblyVersion>10.0.0.0</AssemblyVersion>
@@ -8,16 +7,13 @@
 		<Authors>BHoM</Authors>
 		<Copyright>Copyright © https://github.com/BHoM</Copyright>
 		<RootNamespace>BH.oM.Classification</RootNamespace>
-		<FileVersion>10.0.0.0</FileVersion>
+		<FileVersion>10.1.0.0</FileVersion>
 		<OutputPath>..\Build\</OutputPath>
 	</PropertyGroup>
-
 	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
 		<Exec Command="xcopy &quot;$(TargetDir)$(TargetFileName)&quot;  &quot;$(ProgramData)\BHoM\Assemblies&quot; /Y" />
 	</Target>
-
 	<ItemGroup>
 		<ProjectReference Include="..\BHoM\BHoM.csproj" />
 	</ItemGroup>
-
 </Project>
